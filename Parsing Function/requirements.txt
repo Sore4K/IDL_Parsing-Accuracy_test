@@ -1,0 +1,9 @@
+# For DB Connection
+psycopg2-binary
+SQLAlchemy
+ipython-sql
+#Basic data handling
+pandas
+#Parsing & NER
+spaCy
+HuggingFace
